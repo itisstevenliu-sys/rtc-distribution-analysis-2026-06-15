@@ -1,0 +1,22 @@
+miner_id,balance_rtc,device_family,device_arch,antiquity_multiplier,founder_like
+modern-sophia-Pow-9862e3be,522.651244,x86,broadwell,1.05,True
+victus-x86-scott,267.851392,x86,modern,0.8,True
+RTC5800896ed658aa511D029361b6d7388ddb29248B,230.767103,Apple Silicon,M2,1.2,False
+RTC1c5093d221006a8c83132b808b86739cb26e809e,176.208678,Windows,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",0.8,False
+power8-s824-sophia,90.762591,PowerPC,POWER8,2.0,True
+RTC74b80ab40602e5ae31819912b2fca974484e5dab,73.000682,ARM,aarch64,0.0005,False
+RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e,56.375658,Apple Silicon,M2,1.2,False
+RTC219810c1e939b0f1a8887a5528949da0e5c97b78,18.971504,Apple Silicon,default,1.2,False
+RTC14f06ee294f327f5685d3de5e1ed501cffab33e7,10.310088,Apple Silicon,M4,1.05,False
+trawolta,10.0,Windows,"Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",0.8,False
+RTC7db0e3db28b4be4bab8c8cffc198f11c2c12665b,4.43986,Apple Silicon,M4,1.05,False
+claw-qinlingrongdeMacBook-Pro-48097,2.595925,Apple Silicon,default,1.2,False
+claw-wenkangdemini-29887,1.486423,Apple Silicon,default,1.2,False
+modern-sophiacore-3a168058,1.178065,x86,modern,0.8,True
+still_worthy,1.178065,x86,modern,0.8,False
+nikos1005-rustchain,0.721688,Apple Silicon,M1,1.2,False
+wallet,0.706569,Apple Silicon,M4,1.05,False
+RTC9bfd4bdee47a17a0d0160a865ae905696f1b9920,0.594602,x86,modern,0.8,False
+test-miner,0.081813,Apple Silicon,M4,1.05,False
+11,0.0,Windows,"Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",0.8,False
+openclaw,0.0,x86_64,modern,0.8,False

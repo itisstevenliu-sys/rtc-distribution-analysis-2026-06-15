@@ -1,0 +1,8 @@
+{
+  "/api/balances": 404,
+  "/api/holders": 404,
+  "/api/stats": 404,
+  "/api/wallets": 404,
+  "/wallet/rich-list": 404,
+  "/wallet/top": 404
+}

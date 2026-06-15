@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="28" text-anchor="middle" font-family="sans-serif" font-size="20">RTC Active-Miner Lorenz Curve</text>
+<line x1="60" y1="550" x2="560" y2="50" stroke="#999" stroke-dasharray="6 5"/>
+<line x1="60" y1="550" x2="560" y2="550" stroke="#222"/>
+<line x1="60" y1="550" x2="60" y2="50" stroke="#222"/>
+<polyline points="60.00,550.00 83.81,550.00 107.62,550.00 131.43,549.97 155.24,549.77 179.05,549.53 202.86,549.28 226.67,548.88 250.48,548.48 274.29,547.98 298.10,547.09 321.90,545.58 345.71,542.18 369.52,538.67 393.33,532.22 417.14,513.04 440.95,488.21 464.76,457.34 488.57,397.40 512.38,318.90 536.19,227.79 560.00,50.00" fill="none" stroke="#0b6efd" stroke-width="4"/>
+<text x="310" y="595" text-anchor="middle" font-family="sans-serif">Cumulative wallet share</text>
+<text x="18" y="300" transform="rotate(-90 18 300)" text-anchor="middle" font-family="sans-serif">Cumulative RTC share</text>
+</svg>

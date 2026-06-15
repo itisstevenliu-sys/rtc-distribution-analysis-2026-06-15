@@ -1,0 +1,123 @@
+{
+  "all_wallet_endpoint_probes": {
+    "/api/balances": 404,
+    "/api/holders": 404,
+    "/api/stats": 404,
+    "/api/wallets": 404,
+    "/wallet/rich-list": 404,
+    "/wallet/top": 404
+  },
+  "api_miners_pagination": {
+    "count": 21,
+    "limit": 1000,
+    "offset": 0,
+    "total": 21,
+    "total_enrolled": 22
+  },
+  "epoch": {
+    "blocks_per_epoch": 144,
+    "enrolled_miners": 22,
+    "epoch": 194,
+    "epoch_pot": 1.5,
+    "slot": 28064,
+    "total_supply_rtc": 8388608
+  },
+  "non_founder_balance_total_rtc": 587.4386579999997,
+  "non_founder_gini": 0.784750435117922,
+  "non_founder_nonzero_wallets": 15,
+  "non_founder_top_10_share": 0.9944117790763441,
+  "non_founder_top_1_share": 0.3928360857041181,
+  "non_founder_top_5_share": 0.9453304058855457,
+  "non_founder_wallets": 17,
+  "scope": "public active-miner balances returned by /api/miners",
+  "snapshot_utc": "2026-06-15T17:44:52+00:00",
+  "top_10_non_founder": [
+    {
+      "antiquity_multiplier": 1.2,
+      "balance_rtc": 230.767103,
+      "device_arch": "M2",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "RTC5800896ed658aa511D029361b6d7388ddb29248B"
+    },
+    {
+      "antiquity_multiplier": 0.8,
+      "balance_rtc": 176.208678,
+      "device_arch": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+      "device_family": "Windows",
+      "founder_like": false,
+      "miner_id": "RTC1c5093d221006a8c83132b808b86739cb26e809e"
+    },
+    {
+      "antiquity_multiplier": 0.0005,
+      "balance_rtc": 73.000682,
+      "device_arch": "aarch64",
+      "device_family": "ARM",
+      "founder_like": false,
+      "miner_id": "RTC74b80ab40602e5ae31819912b2fca974484e5dab"
+    },
+    {
+      "antiquity_multiplier": 1.2,
+      "balance_rtc": 56.375658,
+      "device_arch": "M2",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e"
+    },
+    {
+      "antiquity_multiplier": 1.2,
+      "balance_rtc": 18.971504,
+      "device_arch": "default",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "RTC219810c1e939b0f1a8887a5528949da0e5c97b78"
+    },
+    {
+      "antiquity_multiplier": 1.05,
+      "balance_rtc": 10.310088,
+      "device_arch": "M4",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "RTC14f06ee294f327f5685d3de5e1ed501cffab33e7"
+    },
+    {
+      "antiquity_multiplier": 0.8,
+      "balance_rtc": 10.0,
+      "device_arch": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+      "device_family": "Windows",
+      "founder_like": false,
+      "miner_id": "trawolta"
+    },
+    {
+      "antiquity_multiplier": 1.05,
+      "balance_rtc": 4.43986,
+      "device_arch": "M4",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "RTC7db0e3db28b4be4bab8c8cffc198f11c2c12665b"
+    },
+    {
+      "antiquity_multiplier": 1.2,
+      "balance_rtc": 2.595925,
+      "device_arch": "default",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "claw-qinlingrongdeMacBook-Pro-48097"
+    },
+    {
+      "antiquity_multiplier": 1.2,
+      "balance_rtc": 1.486423,
+      "device_arch": "default",
+      "device_family": "Apple Silicon",
+      "founder_like": false,
+      "miner_id": "claw-wenkangdemini-29887"
+    }
+  ],
+  "visible_balance_total_rtc": 1469.8819500000002,
+  "visible_gini": 0.7718733898518662,
+  "visible_nonzero_wallets": 19,
+  "visible_top_10_share": 0.9911673110891659,
+  "visible_top_1_share": 0.3555736186841399,
+  "visible_top_5_share": 0.8764248094889524,
+  "visible_wallets": 21
+}
